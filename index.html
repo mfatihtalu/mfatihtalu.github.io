@@ -31,7 +31,12 @@
   }
   .site a:hover, .site a:focus-visible { transform: translateY(-2px); box-shadow: 0 6px 22px rgba(0, 0, 0, .08); border-color: var(--accent); }
   .site a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
-  .site h2 { font-size: 1.25rem; line-height: 1.3; margin: 0 0 .35rem; color: var(--accent); }
+  .site h2 { font-size: 1.25rem; line-height: 1.3; margin: 0 0 .6rem; color: var(--accent); }
+  /* sitenin ilk sayfasındaki görsel: 2:1 kutu; yatay görseller kutuyu doldurur, dikey kapak (tarih1931) tamamıyla görünür */
+  .shot { display: block; width: 100%; height: auto; aspect-ratio: 2 / 1; object-fit: cover; border-radius: 8px;
+          margin: 0 0 .75rem; background: var(--shot); border: 1px solid var(--line); }
+  .s2 .shot { object-fit: contain; }
+  .s1 .shot { --shot: #070d22; } .s2 .shot { --shot: #e8e4da; } .s3 .shot { --shot: #ffffff; }
   .site p { margin: 0 0 .6rem; }
   .site .url { font-size: .9rem; color: var(--muted); }
   .site .url::after { content: " →"; }
@@ -51,24 +56,30 @@
   <ul class="sites">
     <li class="site s1">
       <a href="https://mfatihtalu.github.io/mr-ders/">
-        <h2>MR Ders Kiti</h2>
-        <p>MR cihazının çalışma mantığı ve verisinin elde edilme aşamaları: hareketli Manâ sayfası, içindekiler,
+        <h2>mr-ders</h2>
+        <img class="shot" src="img/mr-ders.webp" width="640" height="351" loading="lazy"
+             alt="MR Ders Kiti, Manâ sayfasının ilk görseli: Dünya'nın manyetik alanının oluşumu (animasyon)">
+        <p>MR Ders Kiti: MR cihazının çalışma mantığı ve verisinin elde edilme aşamaları: hareketli Manâ sayfası, içindekiler,
            simülasyonlar ve işleyiş.</p>
         <span class="url">mfatihtalu.github.io/mr-ders</span>
       </a>
     </li>
     <li class="site s2">
       <a href="https://mfatihtalu.github.io/tarih1931/">
-        <h2>1931 Resmî Tarih Kitabı ile Kur'an: 16 Kart</h2>
-        <p>1931–1941 yıllarında liselerde okutulan resmî Tarih I–II ders kitaplarının din, vahiy ve nübüvvet hakkındaki
+        <h2>tarih1931</h2>
+        <img class="shot" src="img/tarih1931.png" width="540" height="675" loading="lazy"
+             alt="1931 Resmî Tarih Kitabı ile Kur'an, kart 1: 1931’de liselerde din hakkında ne öğretildi?">
+        <p>1931 Resmî Tarih Kitabı ile Kur'an: 16 Kart. 1931–1941 yıllarında liselerde okutulan resmî Tarih I–II ders kitaplarının din, vahiy ve nübüvvet hakkındaki
            ifadeleri ile Kur'an'ın beyanı, kartlarda yan yana.</p>
         <span class="url">mfatihtalu.github.io/tarih1931</span>
       </a>
     </li>
     <li class="site s3">
       <a href="https://mfatihtalu.github.io/sanattaki-intizam/">
-        <h2>Nizam Atlası</h2>
-        <p>Pilot: MR ve kudret sırları. Âyetleri, Risale-i Nur metinlerini ve MR fiziği gibi bilim konularını
+        <h2>sanattaki-intizam</h2>
+        <img class="shot" src="img/sanattaki-intizam.png" width="800" height="482" loading="lazy"
+             alt="Nizam Atlası başlık slaydı: Pilot: MR ve kudret sırları">
+        <p>Nizam Atlası. Pilot: MR ve kudret sırları. Âyetleri, Risale-i Nur metinlerini ve MR fiziği gibi bilim konularını
            kartlarda bir araya getiren bir atlas taslağı.</p>
         <span class="url">mfatihtalu.github.io/sanattaki-intizam</span>
       </a>

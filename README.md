@@ -2,8 +2,9 @@
 
 https://mfatihtalu.github.io adresindeki giriş sayfası: yayındaki sitelerin bağlantıları.
 
-- [MR Ders Kiti](https://mfatihtalu.github.io/mr-ders/)
-- [1931 Resmî Tarih Kitabı ile Kur'an: 16 Kart](https://mfatihtalu.github.io/tarih1931/)
-- [Nizam Atlası](https://mfatihtalu.github.io/sanattaki-intizam/)
+- [mr-ders](https://mfatihtalu.github.io/mr-ders/): MR Ders Kiti
+- [tarih1931](https://mfatihtalu.github.io/tarih1931/): 1931 Resmî Tarih Kitabı ile Kur'an: 16 Kart
+- [sanattaki-intizam](https://mfatihtalu.github.io/sanattaki-intizam/): Nizam Atlası
 
-Sayfa tek dosyadır (`index.html`); yeni bir site eklemek için oradaki listeye bir `<li class="site">` öğesi eklenir.
+Sayfa `index.html`; kartlardaki görseller `img/` klasöründe (her sitenin ilk sayfasındaki görsel). Yeni bir site eklemek için
+`index.html`'deki listeye bir `<li class="site">` öğesi, `img/`'ye de görseli eklenir.
