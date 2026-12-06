@@ -20,10 +20,11 @@
     margin: 0; background: var(--bg); color: var(--ink);
     font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
   }
-  main { max-width: 860px; margin: 0 auto; padding: 4.5rem 1.25rem 3rem; }
-  header h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 .35rem; letter-spacing: -.01em; }
-  header p { margin: 0; color: var(--muted); }
-  .sites { list-style: none; padding: 0; margin: 2.5rem 0 0; display: grid; gap: 1rem; }
+  main { max-width: 1080px; margin: 0 auto; padding: 3rem 1.25rem; }
+  .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  /* iki sütun: 1. satır mr-ders | sanattaki-intizam, 2. satır tarih1931 | (boş); dar ekranda tek sütun */
+  .sites { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+  .site a { height: 100%; }
   .site a {
     display: block; text-decoration: none; color: inherit; background: var(--card);
     border: 1px solid var(--line); border-left: 5px solid var(--accent); border-radius: 12px;
@@ -41,17 +42,12 @@
   .site .url { font-size: .9rem; color: var(--muted); }
   .site .url::after { content: " →"; }
   .s1 { --accent: var(--c1); } .s2 { --accent: var(--c2); } .s3 { --accent: var(--c3); }
-  footer { margin-top: 3rem; font-size: .9rem; color: var(--muted); }
-  footer a { color: inherit; }
-  @media (max-width: 600px) { main { padding-top: 2.5rem; } header h1 { font-size: 1.6rem; } }
+  @media (max-width: 720px) { main { padding: 1.5rem 1rem; } .sites { grid-template-columns: minmax(0, 1fr); } }
 </style>
 </head>
 <body>
 <main>
-  <header>
-    <h1>Muhammed Fatih Talu</h1>
-    <p>Yayındaki siteler</p>
-  </header>
+  <h1 class="vh">Muhammed Fatih Talu · Siteler</h1>
 
   <ul class="sites">
     <li class="site s1">
@@ -64,16 +60,6 @@
         <span class="url">mfatihtalu.github.io/mr-ders</span>
       </a>
     </li>
-    <li class="site s2">
-      <a href="https://mfatihtalu.github.io/tarih1931/">
-        <h2>tarih1931</h2>
-        <img class="shot" src="img/tarih1931.png" width="540" height="675" loading="lazy"
-             alt="1931 Resmî Tarih Kitabı ile Kur'an, kart 1: 1931’de liselerde din hakkında ne öğretildi?">
-        <p>1931 Resmî Tarih Kitabı ile Kur'an: 16 Kart. 1931–1941 yıllarında liselerde okutulan resmî Tarih I–II ders kitaplarının din, vahiy ve nübüvvet hakkındaki
-           ifadeleri ile Kur'an'ın beyanı, kartlarda yan yana.</p>
-        <span class="url">mfatihtalu.github.io/tarih1931</span>
-      </a>
-    </li>
     <li class="site s3">
       <a href="https://mfatihtalu.github.io/sanattaki-intizam/">
         <h2>sanattaki-intizam</h2>
@@ -84,11 +70,17 @@
         <span class="url">mfatihtalu.github.io/sanattaki-intizam</span>
       </a>
     </li>
+    <li class="site s2">
+      <a href="https://mfatihtalu.github.io/tarih1931/">
+        <h2>tarih1931</h2>
+        <img class="shot" src="img/tarih1931.png" width="540" height="675" loading="lazy"
+             alt="1931 Resmî Tarih Kitabı ile Kur'an, kart 1: 1931’de liselerde din hakkında ne öğretildi?">
+        <p>1931 Resmî Tarih Kitabı ile Kur'an: 16 Kart. 1931–1941 yıllarında liselerde okutulan resmî Tarih I–II ders kitaplarının din, vahiy ve nübüvvet hakkındaki
+           ifadeleri ile Kur'an'ın beyanı, kartlarda yan yana.</p>
+        <span class="url">mfatihtalu.github.io/tarih1931</span>
+      </a>
+    </li>
   </ul>
-
-  <footer>
-    <a href="https://github.com/mfatihtalu">github.com/mfatihtalu</a>
-  </footer>
 </main>
 </body>
 </html>
