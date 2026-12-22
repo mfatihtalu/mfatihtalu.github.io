@@ -7,7 +7,7 @@ https://mfatihtalu.github.io adresindeki giriş sayfası: yayındaki sitelerin b
 - [sanattaki-intizam](https://mfatihtalu.github.io/sanattaki-intizam/): Sanattaki İntizam
 - [tarih1931](https://mfatihtalu.github.io/tarih1931/): 1931 Resmî Tarih Kitabı ile Kur'an: 16 Kart
 
-Sayfa `index.html`; kartlardaki görseller `img/` klasöründe (mr-ders, lise-ders ve tarih1931: sitenin ilk sayfasındaki görsel; sanattaki-intizam: baykuş fotoğrafı). Yeni bir site eklemek için
+Sayfa `index.html`; kartlardaki görseller `img/` klasöründe (mr-ders: çizim; lise-ders ve tarih1931: sitenin ilk sayfasındaki görsel; sanattaki-intizam: baykuş fotoğrafı). Yeni bir site eklemek için
 `index.html`'deki listeye bir `<li class="site">` öğesi, `img/`'ye de görseli eklenir.
 
 Baykuş fotoğrafı (`img/sanattaki-intizam.webp`): Dave Miller/USFWS, kamu malı,
