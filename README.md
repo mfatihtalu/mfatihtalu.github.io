@@ -3,10 +3,11 @@
 https://mfatihtalu.github.io adresindeki giriş sayfası: yayındaki sitelerin bağlantıları.
 
 - [mr-ders](https://mfatihtalu.github.io/mr-ders/): MR Ders Kiti
-- [tarih1931](https://mfatihtalu.github.io/tarih1931/): 1931 Resmî Tarih Kitabı ile Kur'an: 16 Kart
 - [sanattaki-intizam](https://mfatihtalu.github.io/sanattaki-intizam/): Sanattaki İntizam
+- [lise-ders](https://mfatihtalu.github.io/lise-ders/): Okumayı Öğreniyorum (lise öğrencileri için sunum)
+- [tarih1931](https://mfatihtalu.github.io/tarih1931/): 1931 Resmî Tarih Kitabı ile Kur'an: 16 Kart
 
-Sayfa `index.html`; kartlardaki görseller `img/` klasöründe (mr-ders ve tarih1931: sitenin ilk sayfasındaki görsel; sanattaki-intizam: baykuş fotoğrafı). Yeni bir site eklemek için
+Sayfa `index.html`; kartlardaki görseller `img/` klasöründe (mr-ders, lise-ders ve tarih1931: sitenin ilk sayfasındaki görsel; sanattaki-intizam: baykuş fotoğrafı). Yeni bir site eklemek için
 `index.html`'deki listeye bir `<li class="site">` öğesi, `img/`'ye de görseli eklenir.
 
 Baykuş fotoğrafı (`img/sanattaki-intizam.webp`): Dave Miller/USFWS, kamu malı,

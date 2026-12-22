@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Muhammed Fatih Talu · Siteler</title>
-<meta name="description" content="Yayındaki siteler: MR Ders Kiti, 1931 Resmî Tarih Kitabı ile Kur'an ve Sanattaki İntizam.">
+<meta name="description" content="Yayındaki siteler: MR Ders Kiti, Sanattaki İntizam, Okumayı Öğreniyorum ve 1931 Resmî Tarih Kitabı ile Kur'an.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f6feb'/%3E%3Ctext x='16' y='22' font-family='Arial,sans-serif' font-size='15' font-weight='700' fill='white' text-anchor='middle'%3EMT%3C/text%3E%3C/svg%3E">
 <style>
   :root {
     --bg: #f6f7f9; --card: #ffffff; --ink: #1b1f24; --muted: #5b6470; --line: #e1e5ea;
-    --c1: #1f6feb; --c2: #b7791f; --c3: #2f855a;
+    --c1: #1f6feb; --c2: #b7791f; --c3: #2f855a; --c4: #6b46c1;
   }
   @media (prefers-color-scheme: dark) {
     :root { --bg: #0d1117; --card: #161b22; --ink: #e6edf3; --muted: #9aa5b1; --line: #30363d;
-            --c1: #58a6ff; --c2: #e3b341; --c3: #56d364; }
+            --c1: #58a6ff; --c2: #e3b341; --c3: #56d364; --c4: #b794f4; }
   }
   * { box-sizing: border-box; }
   body {
@@ -22,7 +22,7 @@
   }
   main { max-width: 1080px; margin: 0 auto; padding: 3rem 1.25rem; }
   .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-  /* iki sütun: 1. satır mr-ders | sanattaki-intizam, 2. satır tarih1931 | (boş); dar ekranda tek sütun */
+  /* iki sütun: 1. satır mr-ders | sanattaki-intizam, 2. satır lise-ders | tarih1931; dar ekranda tek sütun */
   .sites { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
   .site a { height: 100%; }
   .site a {
@@ -37,11 +37,11 @@
   .shot { display: block; width: 100%; height: auto; aspect-ratio: 2 / 1; object-fit: cover; border-radius: 8px;
           margin: 0 0 .75rem; background: var(--shot); border: 1px solid var(--line); }
   .s2 .shot { object-fit: contain; }
-  .s1 .shot { --shot: #070d22; } .s2 .shot { --shot: #e8e4da; } .s3 .shot { --shot: #ffffff; }
+  .s1 .shot { --shot: #070d22; } .s2 .shot { --shot: #e8e4da; } .s3 .shot { --shot: #ffffff; } .s4 .shot { --shot: #050918; }
   .site p { margin: 0 0 .6rem; }
   .site .url { font-size: .9rem; color: var(--muted); }
   .site .url::after { content: " →"; }
-  .s1 { --accent: var(--c1); } .s2 { --accent: var(--c2); } .s3 { --accent: var(--c3); }
+  .s1 { --accent: var(--c1); } .s2 { --accent: var(--c2); } .s3 { --accent: var(--c3); } .s4 { --accent: var(--c4); }
   @media (max-width: 720px) { main { padding: 1.5rem 1rem; } .sites { grid-template-columns: minmax(0, 1fr); } }
 </style>
 </head>
@@ -67,6 +67,15 @@
         <p>Sanattaki İntizam. Pilot: MR ve kudret sırları. Âyetleri, Risale-i Nur metinlerini ve MR fiziği gibi bilim konularını
            kartlarda bir araya getiren bir atlas taslağı.</p>
         <span class="url">mfatihtalu.github.io/sanattaki-intizam</span>
+      </a>
+    </li>
+    <li class="site s4">
+      <a href="https://mfatihtalu.github.io/lise-ders/">
+        <h2>lise-ders</h2>
+        <img class="shot" src="img/lise-ders.webp" width="1000" height="500" loading="lazy"
+             alt="Okumayı Öğreniyorum sunumunun ilk görseli: Samanyolu galaksisi">
+        <p>Okumayı Öğreniyorum. Lise öğrencileri için Samanyolu'ndan hücreye uzanan hareketli bir sunum.</p>
+        <span class="url">mfatihtalu.github.io/lise-ders</span>
       </a>
     </li>
     <li class="site s2">
