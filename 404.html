@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sayfa bulunamadı</title>
+<script>
+// Dört sitenin alt sayfaları yeni adresteki aynı sayfaya gider; başka istek yönlendirilmez.
+if (/^\/(mr-ders|lise-ders|sanattaki-intizam|tarih1931)(\/|$)/.test(location.pathname))
+  location.replace("https://meaningshare.github.io" + location.pathname + location.search + location.hash);
+</script>
+</head>
+<body><p>Sayfa bulunamadı.</p></body>
+</html>
